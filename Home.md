@@ -11,7 +11,7 @@ It centers around the two simplest ideas, when it comes to developing a product:
 
 We shouldn't treat the different stages of development as isolated parts of development, but as a coherent and logical process, designed for building the right product and then building it right.
 
-## *Momentum* consists of two parts:
+## Foundation and The Flip
 
 **Foundation**
 
