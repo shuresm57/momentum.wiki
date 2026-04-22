@@ -2,7 +2,7 @@ Defining the application is not about laying out vast amounts of technical docum
 
 # The Case
 
-Imagine you have been tasked with following the business development team in optimizing internal workflows. Not only is there no application you can reference, but it is also a part of the business you have little prior experience with.
+Imagine you have been tasked with helping the business development team in optimizing internal workflows. Not only is there no application you can reference, but it is also a part of the business you have little prior experience with.
 
 The team's issue is that when they want to generate a project offer, they need to reference earlier projects and put them into a template. This work is cumbersome and slow, resulting in many hours being spent on a relatively simple task.
 
