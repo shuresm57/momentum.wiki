@@ -20,5 +20,9 @@ See how we did not mention any tech stack, application, or architectural structu
 
 That is how we should define issues: without technologies and without trying to answer the problem.
 
+# Output
+By the end of Define you should have one sentence the whole team agrees on.
 
-
+If your sentence contains a technology, rewrite it.
+If you have two sentences, you have two problems — solve one first.
+If the team disagrees on the sentence, go back to Empathize.
