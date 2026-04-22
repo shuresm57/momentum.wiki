@@ -23,14 +23,17 @@ We shouldn't treat the different stages of development as isolated parts of deve
 
 This is where we build an understanding of the product, whether it exists already or not, sharpen the direction and, most importantly, prepare for the execution. Not only do we find the focus for the product, but we also create meaningful template to ease the workload later on.
 
-**The Flip** - is where direction become practice. Through coordination and testing, documentation and deployment, we ensure that every of an apps development life cycle is treated with the respect and focus it needs for it to withstand tests of time - especially in an era with fast development.
-
-This part of the framework is meant to be iterative, with only one rule: daily iterations.
+**The Flip** 
 
 - Coordinate
 - TDD
 - Deploy
 - Docs
+
+This is where direction become practice. Through coordination and testing, documentation and deployment, we ensure that every of an apps development life cycle is treated with the respect and focus it needs for it to withstand tests of time - especially in an era with fast development.
+
+This part of the framework is meant to be iterative, with only one rule: daily iterations.
+
 
 ## Why Momentum
 
