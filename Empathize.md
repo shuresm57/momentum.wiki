@@ -8,7 +8,7 @@ If we cannot empathize with end users, and explain back to them what we think th
 
 We should always empathize by listening first, ask second, assume never. 
 
-- Listening is the hidden superpower in learning what the issue is. It can also be a good idea to do note-taking, in any way, shape, or form that suits your way of remembering. Note taking can also make you realize, that even though the end-user said something like "Doing all these forms takes too much time" — they didn't say remove the forms. They said they're frustrated. The solution might be autofill, fewer fields, or a smarter flow. You don't know yet and you are not supposed to.
+- Listening is the hidden superpower in learning what the issue is. It can also be a good idea to do note-taking, in any way, shape, or form that suits your way of remembering. Note taking can also make you realize, that even though the end-user said something like "Doing all these forms takes too much time" they didn't say remove the forms. They said they're frustrated. The solution might be autofill, fewer fields, or a smarter flow. You don't know yet and you are not supposed to.
 - Asking should always be led with a "Why..." and never a "How", "Where", or "When". It is your part right now to find out **why** the user needs a different workflow or application not how. The textbook definition of empathize is _"to be able to understand how someone else feels"_. This is to be taken literally.
 - Assuming is the virus that lingers on in projects and slowly kills. Never assume.
 
