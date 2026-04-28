@@ -10,23 +10,29 @@ a teammate is waiting to push. They are not technical problems, but they do stea
 Template exists to eliminate that type of friction before The Flip begins.
 
 # What You Do In Template
-**Stack** — Momentum can not choose your stack, But by the time you reach 
+**Stack** Momentum cannot choose your stack, however, by the time you reach 
 Template, you do. You spent Foundation understanding the problem deeply enough 
 that the right tools are no longer a debate.
 
-**Repository** — Create the repository, name it, initialise it, and get it 
+**Repository** Create the repository, name it, initialise it, and get it 
 running on every local machine before The Flip starts. No one should be 
 setting up their environment mid-sprint.
 
-**Architecture** — Decide on the folder structure and the overall architectural 
+**Architecture** Decide on the folder structure and the overall architectural 
 approach. If you know you are going to need it, create it now.
 
-**Automation** — Set up CI, linting, test coverage reports. These are not 
-things to add later. Later never comes.
+**Automation** Set up CI, linting, test coverage reports. These are not 
+things to add later.
 
-**PR and issue templates** — Define how work enters and exits the codebase 
+**PR and issue templates** Define how work enters and exits the codebase 
 before any work exists in it.
 
-# The Rule
+**CONTRIBUTIONS.md** A CONTRIBUTIONS.md ensures everyone works the same way, 
+regardless of team size. Inconsistent process is a silent killer of quality
+
+If you can think it up, and it isn't code, it's probably needed.
+
+## Ready for the flip?
+
 If you are still debating the stack at the end of Template, go back to 
 Define. The problem is not clear enough yet.
