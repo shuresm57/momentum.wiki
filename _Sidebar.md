@@ -1,7 +1,7 @@
 # Overview
  [Home](https://github.com/shuresm57/momentum/wiki)
 
-## The Flip
+## The Foundation
 
 [Empathize](https://github.com/shuresm57/momentum/wiki/Empathize)
 
