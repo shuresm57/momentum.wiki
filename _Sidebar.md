@@ -1,4 +1,8 @@
-## [Home](https://github.com/shuresm57/momentum/wiki)
+# Overview
+ [Home](https://github.com/shuresm57/momentum/wiki)
 
-### [Empathize](https://github.com/shuresm57/momentum/wiki/Empathize)
-### [Define](https://github.com/shuresm57/momentum/wiki/Define)
+## The Flip
+
+[Empathize](https://github.com/shuresm57/momentum/wiki/Empathize)
+
+[Define](https://github.com/shuresm57/momentum/wiki/Define)
