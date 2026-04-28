@@ -9,4 +9,4 @@
 
 [Prototype](https://github.com/shuresm57/momentum/wiki/Prototype)
 
-[Validation](https://github.com/shuresm57/momentum/wiki/Validation)
+[Validate](https://github.com/shuresm57/momentum/wiki/Validate)
