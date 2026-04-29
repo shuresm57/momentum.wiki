@@ -40,7 +40,7 @@ before any work exists in it.
 **CONTRIBUTIONS.md** 
 
 A CONTRIBUTIONS.md ensures everyone works the same way, 
-regardless of team size. Inconsistent process is a silent killer of quality
+regardless of team size. Inconsistent process is a silent killer of quality.
 
 If you can think it up, and it isn't code, it's probably needed.
 
