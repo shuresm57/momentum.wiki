@@ -44,6 +44,8 @@ regardless of team size. Inconsistent process is a silent killer of quality
 
 If you can think it up, and it isn't code, it's probably needed.
 
+If Empathize, Define and Prototype are the thinking, Template is where the thinking becomes structure. Without it, The Flip has no foundation to build on.
+
 ## Ready for the flip?
 
 If you are still debating the stack at the end of Template, go back to 
