@@ -10,6 +10,11 @@ a teammate is waiting to push. They are not technical problems, but they do stea
 Template exists to eliminate that type of friction before The Flip begins.
 
 # What You Do In Template
+
+**Coordinate**
+
+As a team, you need to decide how you want to coordinate the work you are going into. Deciding this during Template means the first day of The Flip starts with clarity, not confusion. The details of Coordinate is found [here](https://github.com/shuresm57/momentum/wiki/Coordinate).
+
 **Stack** 
 
 Momentum cannot choose your stack, however, by the time you reach 
