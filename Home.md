@@ -37,7 +37,7 @@ withstand the test of time.
 This part of the framework is iterative, with only one rule: daily iterations.
 
 ## Why Momentum
-A lot of teams struggle — not because of a lack of effort, but because of 
+A lot of teams struggle, not because of a lack of effort, but because of 
 inconsistent ways of working. Bureaucratic meetings tire developers and 
 erode the motivation needed to build a great product.
 
